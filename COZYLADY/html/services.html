@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+
+</html><!DOCTYPE html>
+<head>
+  <title>COZY LADIES</title>
+  <link rel="stylesheet" href="../css/style.css">
+  
+</head>
+<body>
+<style>
+  .dashboard {
+  text-align: center;
+  padding: 40px;
+  background-color: #f3e7d7; /* your beige background */
+}
+
+.dashboard h1 {
+  font-size: 40px;
+  margin-bottom: 5px;
+  font-family: 'Georgia', serif;
+  letter-spacing: 2px;
+}
+
+.subtitle {
+  font-size: 16px;
+  margin-bottom: 40px;
+  color: #444;
+  font-style: italic;
+}
+
+
+ 
+.service-container {
+  display: flex;
+  justify-content: center; /* centers the 3 columns */
+  gap: 40px; /* space between columns */
+  flex-wrap: wrap; /* allows wrap on smaller screens */
+  margin-top: 40px;
+}
+
+.service-card {
+  width: 300px;
+  text-align: center;
+}
+
+.service-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.service-card h3 {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: 500;
+}
+.service-btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 25px;
+    background-color: #c59d7f; /* soft beige brown */
+    color: #fff;
+    border-radius: 25px;
+    font-family: 'Georgia', serif;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.service-btn:hover {
+    background-color: #a37c63;
+    transform: scale(1.05);
+}
+
+
+</style>
+
+<div id="chat-button">💬</div>
+
+<!-- Chat Box -->
+<div id="chat-box">
+  <div class="chat-header">
+    <span>Support Chat</span>
+    <button id="close-chat">✖</button>
+  </div>
+
+  <div class="chat-body" id="chat-messages">
+    <p class="bot">Hello! How can I help you?</p>
+  </div>
+
+  <div class="chat-input">
+    <input type="text" id="chat-text" placeholder="Type a message...">
+    <button id="send-chat">Send</button>
+  </div>
+</div>
+
+<header>
+  <div class="brand">COZY LADIES</div>
+
+  <nav class="cozy-navbar">
+  <ul>
+      <li><a href="../dashboard.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="ideas.html">Ideas and Style</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<div class="dashboard">
+  <h1>SERVICES AT COZY LADIES</h1>
+  <p class="subtitle">Here For You</p>
+
+  <div class="service-container">
+    <div class="service-card">
+      <img src="../images/wedding.jpg " alt="wedding Decorations">
+      <h3> Wedding Decorations</h3>
+      <p>Includes Indoor and Outdoor Events</p>
+     <a href="https://ph.pinterest.com/cozyladies/?fbclid=IwY2xjawNxNsEBHSVX--4VUBsBkbzI4okTG_woX3Kc-VLTWtIDfZtwyX72eOop35ejSZPadw" target="_blank" class="service-btn">
+    View All
+</a>
+    </div>
+    <div class="service-card">
+      <img src="../images/PARTY.jpg" alt=" birthday Decorations">
+      <h3> Birthday Decorations</h3>
+       <p>Includes Indoor and Outdoor Events</p>
+       <a href="https://ph.pinterest.com/cozyladies/?fbclid=IwY2xjawNxNsEBHSVX--4VUBsBkbzI4okTG_woX3Kc-VLTWtIDfZtwyX72eOop35ejSZPadw" target="_blank" class="service-btn">
+    View All
+</a>
+    </div>
+    <div class="service-card">
+      <img src="../images/other.jpg" alt="other events">
+      <h3>Other Events</h3>
+       <p>Includes Indoor and Outdoor Events</p>
+       <a href="https://ph.pinterest.com/cozyladies/?fbclid=IwY2xjawNxNsEBHSVX--4VUBsBkbzI4okTG_woX3Kc-VLTWtIDfZtwyX72eOop35ejSZPadw" target="_blank" class="service-btn">
+    View All
+</a>
+    </div>
+  </div>
+</div>
+</body>
+</html>
+

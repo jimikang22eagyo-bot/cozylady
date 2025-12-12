@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<head>
+  <title>COZY LADIES</title>
+  <link rel="stylesheet" href="../css/style.css">
+  
+</head>
+<body>
+
+<header>
+  <div class="brand">COZY LADIES</div>
+
+  <nav class="cozy-navbar">
+    <ul>
+      <li><a href="./dashboard.html">Home</a></li>
+      <li><a href="html/services.html">Services</a></li>
+      <li><a href="html/ideas.html">Ideas and Style</a></li>
+      <li><a href="html/about.html">About</a></li>
+      <li><a href="html/team.html">Team</a></li>
+      <li><a href="html/contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-text">
+    <h1>COZY LADIES</h1>
+    <p>Where Beauty Creates Aesthetic Arts</p>
+  </div>
+</section>
+<!-- Floating Chat Button -->
+<div id="chat-button">💬</div>
+
+<!-- Chat Box -->
+<div id="chat-box">
+  <div class="chat-header">
+    <span>Support Chat</span>
+    <button id="close-chat">✖</button>
+  </div>
+
+  <div class="chat-body" id="chat-messages">
+    <p class="bot">Hello! How can I help you?</p>
+  </div>
+
+  <div class="chat-input">
+    <input type="text" id="chat-text" placeholder="Type a message...">
+    <button id="send-chat">Send</button>
+  </div>
+</div>
+<script>
+const chatButton = document.getElementById("chat-button");
+const chatBox = document.getElementById("chat-box");
+const closeChat = document.getElementById("close-chat");
+const sendBtn = document.getElementById("send-chat");
+const chatInput = document.getElementById("chat-text");
+const chatMessages = document.getElementById("chat-messages");
+
+chatButton.onclick = () => {
+  chatBox.style.display = "flex";
+  chatButton.style.display = "none";
+}
+
+closeChat.onclick = () => {
+  chatBox.style.display = "none";
+  chatButton.style.display = "flex";
+}
+
+sendBtn.onclick = sendMessage;
+
+function sendMessage() {
+  let text = chatInput.value.trim();
+  if(text === "") return;
+
+  let msg = document.createElement("p");
+  msg.className = "user";
+  msg.textContent = text;
+  chatMessages.appendChild(msg);
+  chatInput.value = "";
+
+  // Auto scroll to bottom
+  chatMessages.scrollTop = chatMessages.scrollHeight;
+}
+</script>
+
+
+</body>
+</html>

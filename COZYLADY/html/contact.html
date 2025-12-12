@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>COZY LADIES</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+<style>
+  .contact-section {
+    width: 100%;
+    height: 500px;
+    background: url('../images/cozy.png') center/cover no-repeat;
+    padding: 100px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .contact-box {
+    background: #f3e9dc;
+    width: 65%;
+    padding: 40px 60px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  }
+
+  .contact-column {
+    text-align: center;
+    flex: 1;
+  }
+
+  .contact-column h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #444;
+  }
+
+  .contact-column p {
+    font-size: 15px;
+    color: #333;
+    line-height: 1.5;
+  }
+
+  .contact-socials i {
+    font-size: 22px;
+    margin: 0 10px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .contact-socials i:hover {
+    color: #c49370;
+    transform: scale(1.2);
+  }
+
+  @media (max-width: 768px) {
+    .contact-box {
+      flex-direction: column;
+      text-align: center;
+      gap: 20px;
+    }
+  }
+</style>
+
+<div id="chat-button">💬</div>
+
+<!-- Chat Box -->
+<div id="chat-box">
+  <div class="chat-header">
+    <span>Support Chat</span>
+    <button id="close-chat">✖</button>
+  </div>
+
+  <div class="chat-body" id="chat-messages">
+    <p class="bot">Hello! How can I help you?</p>
+  </div>
+
+  <div class="chat-input">
+    <input type="text" id="chat-text" placeholder="Type a message...">
+    <button id="send-chat">Send</button>
+  </div>
+</div>
+<header>
+  <div class="brand">COZY LADIES</div>
+
+  <nav class="cozy-navbar">
+    <ul>
+      <li><a href="../dashboard.html">Home</a></li>
+      <li><a href="services.html">Services</a></li>
+      <li><a href="ideas.html">Ideas and Style</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="team.html">Team</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- Correct Contact Section -->
+<section class="contact-section">
+  <div class="contact-box">
+
+    <div class="contact-column">
+      <h3>Call</h3>
+      <p>(966) 291-4039</p>
+    </div>
+
+    <div class="contact-column">
+      <h3>Email</h3>
+      <p>cozyladiesph@gmail.com</p>
+    </div>
+
+    <div class="contact-column">
+      <h3>Follow</h3>
+      <div class="contact-socials">
+        <a href="https://facebook.com" target="_blank">
+          <i class="fab fa-facebook"></i>
+        </a>
+
+        <a href="https://instagram.com" target="_blank">
+          <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+</body>
+</html>

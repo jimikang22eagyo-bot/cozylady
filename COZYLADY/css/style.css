@@ -1,0 +1,190 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background: #f7efe7;
+}
+
+header {
+  text-align: center;
+  background: #d9b294;
+  padding: 15px 0;
+}
+
+.brand {
+  font-size: 28px;
+  font-weight: 600;
+  font-family: 'Playfair Display', serif;
+  margin-bottom: 10px;
+}
+
+/* Navbar Style */
+.cozy-navbar {
+  width: 80%;
+  margin: 0 auto;
+  background: #ead5c4;
+  padding: 12px 20px;
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+}
+
+.cozy-navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  padding: 0;
+  margin: 0;
+}
+
+.cozy-navbar li a {
+  text-decoration: none;
+  color: #4a3b38;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.cozy-navbar li a:hover {
+  font-weight: 600;
+  color: black;
+}
+
+.hero {
+  width: 100%;
+  height: 800px;
+  background: url("../images/cozy.png") center/cover no-repeat;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 245, 239, 0.4);
+  backdrop-filter: none;
+}
+
+.hero-text {
+  position: relative;
+  text-align: center;
+  color: #4a3b38;
+}
+
+.hero-text h1 {
+  font-size: 80px;
+  font-family: 'Playfair Display', serif;
+  background: rgba(255, 243, 230, 0.8);
+  padding: 15px 40px;
+  border-radius: 25px;
+}
+
+.hero-text p {
+  margin-top: 10px;
+  font-size: 26px;
+  font-weight: 500;
+   background: rgba(255, 243, 230, 0.8);
+   border-radius: 25px;
+   padding: 15px 40px;
+}
+
+/* 🎀 Floating Chat Button */
+#chat-button {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  background: #b08d57; /* soft gold */
+  color: #fff;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 999;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.18);
+}
+
+/* 🪄 Chat Box Panel */
+#chat-box {
+  position: fixed;
+  bottom: 90px;
+  right: 20px;
+  width: 300px;
+  background: #f7f2e8; /* warm cream */
+  border-radius: 18px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+  z-index: 999;
+  font-family: "Poppins", sans-serif;
+}
+
+/* 🌿 Header */
+.chat-header {
+  background: #c4b39d; /* beige-gold warm tone */
+  color: #fff;
+  padding: 12px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+}
+
+/* ✍ Message Area */
+.chat-body {
+  padding: 10px;
+  height: 250px;
+  overflow-y: auto;
+  background: #fefcf8;
+}
+
+/* 🌸 Input Bar */
+.chat-input {
+  display: flex;
+  border-top: 1px solid #e7dbc9;
+}
+
+.chat-input input {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  background: #fff;
+  outline: none;
+}
+
+.chat-input button {
+  background: #b08d57; /* gold button */
+  color: white;
+  border: none;
+  padding: 10px 12px;
+  cursor: pointer;
+}
+
+/* 💬 Chat Bubbles */
+.bot {
+  background: #e6e3d8; /* Taupe / Cream grey */
+  padding: 9px 12px;
+  width: fit-content;
+  border-radius: 12px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  color: #444;
+}
+
+.user {
+  background: #b08d57; /* Gold bubble */
+  color: #fff;
+  padding: 9px 12px;
+  width: fit-content;
+  border-radius: 12px;
+  margin-left: auto;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
